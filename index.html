@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Premium car rental service offering a wide selection of vehicles at competitive prices."
+    />
+    <meta
+      name="keywords"
+      content="car rental, vehicles, transportation, auto rental"
+    />
+    <title>LuxeCars - Premium Car Rental Service</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="nav-container">
+        <div class="nav container">
+          <a href="#home" class="logo">LuxeCars<span>.</span></a>
+          <div class="navbar">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="featured.html" class="nav-link">Featured</a>
+            <a href="rentals.html" class="nav-link">Rentals</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="reviews.html" class="nav-link">Reviews</a>
+          </div>
+          <div class="nav-icons">
+            <a href="#" aria-label="Search" class="nav-icon"
+              ><i class="bx bx-search"></i
+            ></a>
+            <button
+              id="auth-btn"
+              class="nav-icon user-icon"
+              aria-label="User account"
+            >
+              <i class="bx bxs-user"></i>
+            </button>
+            <div id="user-menu" class="user-menu hidden">
+              <a href="#" id="user-profile-link" class="user-menu-item"
+                >Profile</a
+              >
+              <a href="#" id="logout-btn" class="user-menu-item">Logout</a>
+            </div>
+            <button
+              class="menu-toggle"
+              aria-label="Toggle menu"
+              aria-expanded="false"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section class="home" id="home">
+      <div class="home-content container">
+        <div class="home-text">
+          <h1>Find Your Perfect Ride</h1>
+          <p>
+            Experience luxury and comfort with our premium car rental services
+          </p>
+        </div>
+        <div class="home-img">
+          <img src="peugeot208.avif" alt="Featured Peugeot 208 vehicle" />
+        </div>
+      </div>
+      <form action="#" class="input-form" id="search-form">
+        <div class="input-box input-border">
+          <label for="location">Location</label>
+          <input
+            type="text"
+            id="location"
+            name="location"
+            placeholder="City or airport"
+            required
+          />
+        </div>
+        <div class="input-box input-border">
+          <label for="start-date">Pick-up Date</label>
+          <input type="date" id="start-date" name="start-date" required />
+        </div>
+        <div class="input-box input-border">
+          <label for="return-date">Return Date</label>
+          <input type="date" id="return-date" name="return-date" required />
+        </div>
+        <button type="submit" class="search-btn">
+          <i class="bx bx-search"></i> Search
+        </button>
+      </form>
+    </section>
+    <section class="trending container" id="trending">
+      <div class="section-header">
+        <h2>Featured Vehicles</h2>
+        <p class="section-subtitle">
+          Check out our most popular rental options
+        </p>
+      </div>
+      <div class="trending-content">
+        <div class="trend-box">
+          <div class="trend-badge">Gasoil</div>
+          <div class="trend-img-wrapper">
+            <img src="gris.avif" alt="Peugeot 208 Grey vehicle" />
+          </div>
+          <h3>Peugeot 208 Grey</h3>
+          <p class="price">From <strong>300 DH</strong>/day</p>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+        <div class="trend-box">
+          <div class="trend-badge">Gasoil</div>
+          <div class="trend-img-wrapper">
+            <img
+              src="dacia sandero grey.avif"
+              alt="Dacia Sandero Grey vehicle"
+            />
+          </div>
+          <h3>Dacia Sandero Grey</h3>
+          <p class="price">From <strong>300 DH</strong>/day</p>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+        <div class="trend-box">
+          <div class="trend-badge">Gasoil</div>
+          <div class="trend-img-wrapper">
+            <img src="peugeot208.avif" alt="Peugeot 208 White vehicle" />
+          </div>
+          <h3>Peugeot 208 White</h3>
+          <p class="price">From <strong>300 DH</strong>/day</p>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+        <div class="trend-box">
+          <div class="trend-badge">Gasoil</div>
+          <div class="trend-img-wrapper">
+            <img src="clio black.jfif" alt="Clio Black vehicle" />
+          </div>
+          <h3>Clio Black</h3>
+          <p class="price">From <strong>300 DH</strong>/day</p>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+    </section>
+    <section class="rentals container" id="rentals">
+      <div class="section-header">
+        <h2>Our Fleet</h2>
+        <p class="section-subtitle">
+          Discover our premium selection of vehicles, engineered for comfort,
+          safety, and reliability. Whether you need a compact sedan or spacious
+          SUV, we have the perfect car for your journey.
+        </p>
+      </div>
+      <div class="rentals-content">
+        <div class="rental-box">
+          <div class="rental-top">
+            <span class="car-type">Sedan</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <i class="bx bxs-heart"></i>
+            </button>
+          </div>
+          <div class="rental-img-wrapper">
+            <img src="peugeot208.avif" alt="Sedan rental car" />
+          </div>
+          <h3>Peugeot 208</h3>
+          <div class="car-features">
+            <span><i class="bx bx-cog"></i> Automatic</span>
+            <span><i class="bx bx-user"></i> 5 Seats</span>
+          </div>
+          <div class="price-btn">
+            <p class="rental-price">450 <span>DH/day</span></p>
+            <button class="rental-btn book-btn" data-car="Peugeot 208">
+              Book Now
+            </button>
+          </div>
+        </div>
+        <div class="rental-box">
+          <div class="rental-top">
+            <span class="car-type">Sedan</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <i class="bx bxs-heart"></i>
+            </button>
+          </div>
+          <div class="rental-img-wrapper">
+            <img src="dacia sandero grey.avif" alt="Sedan rental car" />
+          </div>
+          <h3>Dacia Sandero</h3>
+          <div class="car-features">
+            <span><i class="bx bx-cog"></i> Automatic</span>
+            <span><i class="bx bx-user"></i> 5 Seats</span>
+          </div>
+          <div class="price-btn">
+            <p class="rental-price">350 <span>DH/day</span></p>
+            <button class="rental-btn book-btn" data-car="Dacia Sandero">
+              Book Now
+            </button>
+          </div>
+        </div>
+        <div class="rental-box">
+          <div class="rental-top">
+            <span class="car-type">SUV</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <i class="bx bxs-heart"></i>
+            </button>
+          </div>
+          <div class="rental-img-wrapper">
+            <img src="peugeot208.avif" alt="SUV rental car" />
+          </div>
+          <h3>Premium SUV</h3>
+          <div class="car-features">
+            <span><i class="bx bx-cog"></i> Automatic</span>
+            <span><i class="bx bx-user"></i> 7 Seats</span>
+          </div>
+          <div class="price-btn">
+            <p class="rental-price">650 <span>DH/day</span></p>
+            <button class="rental-btn book-btn" data-car="Premium SUV">
+              Book Now
+            </button>
+          </div>
+        </div>
+        <div class="rental-box">
+          <div class="rental-top">
+            <span class="car-type">Sedan</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <i class="bx bxs-heart"></i>
+            </button>
+          </div>
+          <div class="rental-img-wrapper">
+            <img src="gris.avif" alt="Sedan rental car" />
+          </div>
+          <h3>Clio Premium</h3>
+          <div class="car-features">
+            <span><i class="bx bx-cog"></i> Manual</span>
+            <span><i class="bx bx-user"></i> 5 Seats</span>
+          </div>
+          <div class="price-btn">
+            <p class="rental-price">280 <span>DH/day</span></p>
+            <button class="rental-btn book-btn" data-car="Clio Premium">
+              Book Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews container" id="reviews">
+      <div class="section-header">
+        <h2>Customer Reviews</h2>
+        <p class="section-subtitle">
+          What our satisfied customers say about us
+        </p>
+      </div>
+      <div class="reviews-content">
+        <div class="review-card">
+          <div class="stars">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+          </div>
+          <p class="review-text">
+            "Excellent service! The car was clean, well-maintained, and the
+            rental process was seamless."
+          </p>
+          <p class="review-author">- Ahmed Hassan</p>
+        </div>
+        <div class="review-card">
+          <div class="stars">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+          </div>
+          <p class="review-text">
+            "Great prices and friendly staff. I'll definitely rent from them
+            again on my next trip!"
+          </p>
+          <p class="review-author">- Fatima Mohamed</p>
+        </div>
+        <div class="review-card">
+          <div class="stars">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+          </div>
+          <p class="review-text">
+            "Perfect experience from booking to return. Highly recommended for
+            anyone looking for reliable car rentals."
+          </p>
+          <p class="review-author">- Sarah Williams</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact container" id="contact">
+      <div class="section-header">
+        <h2>Get in Touch</h2>
+        <p class="section-subtitle">Have questions? We're here to help</p>
+      </div>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="info-box">
+            <i class="bx bxs-phone"></i>
+            <h4>Phone</h4>
+            <p>+212 5XX XXX XXX</p>
+          </div>
+          <div class="info-box">
+            <i class="bx bxs-envelope"></i>
+            <h4>Email</h4>
+            <p>info@luxecars.com</p>
+          </div>
+          <div class="info-box">
+            <i class="bx bxs-map"></i>
+            <h4>Location</h4>
+            <p>Agadir, Morocco</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content container">
+        <div class="footer-section">
+          <h3>LuxeCars</h3>
+          <p>Premium car rental service for your every journey.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#rentals">Rentals</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"
+              ><i class="bx bxl-facebook"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="bx bxl-instagram"></i
+            ></a>
+            <a href="#" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 LuxeCars. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- ============ LOGIN MODAL ============ -->
+    <div id="auth-modal" class="modal hidden">
+      <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="auth-container">
+          <div id="login-form" class="auth-form active">
+            <h2>Login</h2>
+            <form id="login-input">
+              <input type="email" placeholder="Email" required />
+              <input type="password" placeholder="Password" required />
+              <button type="submit" class="auth-btn">Login</button>
+            </form>
+            <p>
+              Don't have an account? <a href="#" class="toggle-auth">Sign up</a>
+            </p>
+          </div>
+
+          <div id="signup-form" class="auth-form">
+            <h2>Create Account</h2>
+            <form id="signup-input">
+              <input type="text" placeholder="Full Name" required />
+              <input type="email" placeholder="Email" required />
+              <input type="password" placeholder="Password" required />
+              <input type="password" placeholder="Confirm Password" required />
+              <button type="submit" class="auth-btn">Sign Up</button>
+            </form>
+            <p>
+              Already have an account? <a href="#" class="toggle-auth">Login</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ BOOKING MODAL ============ -->
+    <div id="booking-modal" class="modal hidden">
+      <div class="modal-content booking-form-container">
+        <button class="modal-close">&times;</button>
+        <h2>Complete Your Booking</h2>
+        <form id="booking-form">
+          <div class="form-group">
+            <label>Car Name</label>
+            <input type="text" id="car-name" readonly />
+          </div>
+          <div class="form-group">
+            <label>Your Name</label>
+            <input
+              type="text"
+              id="customer-name"
+              placeholder="Full Name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input
+              type="email"
+              id="customer-email"
+              placeholder="Email"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input
+              type="tel"
+              id="customer-phone"
+              placeholder="Phone Number"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label>Pick-up Date</label>
+            <input type="date" id="booking-start-date" required />
+          </div>
+          <div class="form-group">
+            <label>Return Date</label>
+            <input type="date" id="booking-end-date" required />
+          </div>
+          <div class="form-group">
+            <label>Special Requests</label>
+            <textarea
+              id="booking-notes"
+              placeholder="Any special requests..."
+              rows="3"
+            ></textarea>
+          </div>
+          <button type="submit" class="booking-submit-btn">
+            Confirm Booking
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============ ADMIN DASHBOARD ============ -->
+    <div id="admin-dashboard" class="modal hidden">
+      <div class="modal-content admin-container">
+        <button class="modal-close">&times;</button>
+        <h2>Booking Requests</h2>
+        <div id="bookings-list" class="bookings-list">
+          <p class="no-bookings">No booking requests yet</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ WHATSAPP WIDGET ============ -->
+    <div class="whatsapp-widget">
+      <button
+        class="whatsapp-toggle"
+        id="whatsapp-toggle"
+        aria-label="Open WhatsApp chat"
+      >
+        <i class="bx bxl-whatsapp"></i>
+      </button>
+      <div id="whatsapp-chat" class="whatsapp-chat hidden">
+        <div class="whatsapp-header">
+          <h3>LuxeCars Support</h3>
+          <button class="whatsapp-close" id="whatsapp-close">&times;</button>
+        </div>
+        <div class="whatsapp-messages" id="whatsapp-messages">
+          <div class="message bot-message">
+            <p>Hello! 👋 How can we help you today?</p>
+          </div>
+        </div>
+        <form id="whatsapp-form" class="whatsapp-input-form">
+          <input
+            type="text"
+            id="whatsapp-input"
+            placeholder="Type your message..."
+            required
+          />
+          <button type="submit" aria-label="Send message">
+            <i class="bx bx-send"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="auth.js"></script>
+    <script src="whatsapp.js"></script>
+  </body>
+</html>

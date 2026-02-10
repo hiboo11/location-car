@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Customer reviews and testimonials for LuxeCars."
+    />
+    <meta name="keywords" content="reviews, testimonials, customer feedback" />
+    <title>Customer Reviews - LuxeCars</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="nav-container">
+        <div class="nav container">
+          <a href="index.html" class="logo">LuxeCars<span>.</span></a>
+          <div class="navbar">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="featured.html" class="nav-link">Featured</a>
+            <a href="rentals.html" class="nav-link">Rentals</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="reviews.html" class="nav-link active">Reviews</a>
+          </div>
+          <div class="nav-icons">
+            <a href="#" aria-label="Search" class="nav-icon"
+              ><i class="bx bx-search"></i
+            ></a>
+            <button
+              id="auth-btn"
+              class="nav-icon user-icon"
+              aria-label="User account"
+            >
+              <i class="bx bxs-user"></i>
+            </button>
+            <div id="user-menu" class="user-menu hidden">
+              <a href="#" id="user-profile-link" class="user-menu-item"
+                >Profile</a
+              >
+              <a href="#" id="logout-btn" class="user-menu-item">Logout</a>
+            </div>
+            <button
+              class="menu-toggle"
+              aria-label="Toggle menu"
+              aria-expanded="false"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="reviews-hero">
+      <div class="container">
+        <h1>Customer Reviews</h1>
+        <p>What our satisfied customers say about us</p>
+      </div>
+    </section>
+
+    <section class="reviews container" id="reviews">
+      <div class="section-header">
+        <h2>Testimonials</h2>
+        <p class="section-subtitle">
+          Don't just take our word for it - hear what our customers have to say
+        </p>
+      </div>
+      <div class="reviews-content">
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-info">
+              <h4>Ahmed Hassan</h4>
+              <p class="review-date">2 weeks ago</p>
+            </div>
+            <div class="stars">
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+            </div>
+          </div>
+          <p class="review-text">
+            "Excellent service! The car was clean, well-maintained, and the
+            rental process was seamless. Highly recommend LuxeCars for anyone
+            looking for a reliable rental."
+          </p>
+          <p class="review-car">Rented: Peugeot 208</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-info">
+              <h4>Fatima Mohamed</h4>
+              <p class="review-date">1 month ago</p>
+            </div>
+            <div class="stars">
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+            </div>
+          </div>
+          <p class="review-text">
+            "Great prices and friendly staff. The booking process was easy and
+            fast. I'll definitely rent from them again on my next trip!"
+          </p>
+          <p class="review-car">Rented: Dacia Sandero</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-info">
+              <h4>Sarah Williams</h4>
+              <p class="review-date">3 weeks ago</p>
+            </div>
+            <div class="stars">
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+            </div>
+          </div>
+          <p class="review-text">
+            "Perfect experience from booking to return. Highly recommended for
+            anyone looking for reliable car rentals. Best prices in town!"
+          </p>
+          <p class="review-car">Rented: Premium SUV</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-info">
+              <h4>Mohammed El-Amrani</h4>
+              <p class="review-date">1 month ago</p>
+            </div>
+            <div class="stars">
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+            </div>
+          </div>
+          <p class="review-text">
+            "Amazing service and professional team. The car was in perfect
+            condition. I had a comfortable journey thanks to LuxeCars!"
+          </p>
+          <p class="review-car">Rented: Clio Premium</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-info">
+              <h4>Lisa Johnson</h4>
+              <p class="review-date">2 months ago</p>
+            </div>
+            <div class="stars">
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+            </div>
+          </div>
+          <p class="review-text">
+            "Customer service is top-notch! They helped me with everything and
+            made sure I had the best experience possible."
+          </p>
+          <p class="review-car">Rented: Peugeot 208</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-info">
+              <h4>Carlos Rodriguez</h4>
+              <p class="review-date">2 weeks ago</p>
+            </div>
+            <div class="stars">
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+              <i class="bx bxs-star"></i>
+            </div>
+          </div>
+          <p class="review-text">
+            "Best rental service in the area. Competitive prices, great
+            vehicles, and professional service. Will be back for sure!"
+          </p>
+          <p class="review-car">Rented: Premium SUV</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="rating-summary container">
+      <div class="summary-content">
+        <div class="rating-box">
+          <div class="big-rating">4.8</div>
+          <p>Average Rating</p>
+          <div class="stars">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+          </div>
+        </div>
+        <div class="rating-stats">
+          <div class="stat-item">
+            <span class="stat-label">5 Stars</span>
+            <div class="stat-bar">
+              <div class="stat-fill" style="width: 85%"></div>
+            </div>
+            <span class="stat-count">425 reviews</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">4 Stars</span>
+            <div class="stat-bar">
+              <div class="stat-fill" style="width: 12%"></div>
+            </div>
+            <span class="stat-count">60 reviews</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">3 Stars</span>
+            <div class="stat-bar">
+              <div class="stat-fill" style="width: 2%"></div>
+            </div>
+            <span class="stat-count">10 reviews</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content container">
+        <div class="footer-section">
+          <h3>LuxeCars</h3>
+          <p>Premium car rental service for your every journey.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="featured.html">Featured</a></li>
+            <li><a href="rentals.html">Rentals</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"
+              ><i class="bx bxl-facebook"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="bx bxl-instagram"></i
+            ></a>
+            <a href="#" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 LuxeCars. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- ============ AUTH MODAL ============ -->
+    <div id="auth-modal" class="modal hidden">
+      <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="auth-container">
+          <div id="login-form" class="auth-form active">
+            <h2>Login</h2>
+            <form id="login-input">
+              <input type="email" placeholder="Email" required />
+              <input type="password" placeholder="Password" required />
+              <button type="submit" class="auth-btn">Login</button>
+            </form>
+            <p>
+              Don't have an account? <a href="#" class="toggle-auth">Sign up</a>
+            </p>
+          </div>
+          <div id="signup-form" class="auth-form">
+            <h2>Create Account</h2>
+            <form id="signup-input">
+              <input type="text" placeholder="Full Name" required />
+              <input type="email" placeholder="Email" required />
+              <input type="password" placeholder="Password" required />
+              <input type="password" placeholder="Confirm Password" required />
+              <button type="submit" class="auth-btn">Sign Up</button>
+            </form>
+            <p>
+              Already have an account? <a href="#" class="toggle-auth">Login</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ WHATSAPP WIDGET ============ -->
+    <div class="whatsapp-widget">
+      <button
+        class="whatsapp-toggle"
+        id="whatsapp-toggle"
+        aria-label="Open WhatsApp chat"
+      >
+        <i class="bx bxl-whatsapp"></i>
+      </button>
+      <div id="whatsapp-chat" class="whatsapp-chat hidden">
+        <div class="whatsapp-header">
+          <h3>LuxeCars Support</h3>
+          <button class="whatsapp-close" id="whatsapp-close">&times;</button>
+        </div>
+        <div class="whatsapp-messages" id="whatsapp-messages">
+          <div class="message bot-message">
+            <p>Hello! 👋 How can we help you today?</p>
+          </div>
+        </div>
+        <form id="whatsapp-form" class="whatsapp-input-form">
+          <input
+            type="text"
+            id="whatsapp-input"
+            placeholder="Type your message..."
+            required
+          />
+          <button type="submit" aria-label="Send message">
+            <i class="bx bx-send"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="auth.js"></script>
+    <script src="whatsapp.js"></script>
+  </body>
+</html>

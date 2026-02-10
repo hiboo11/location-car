@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact LuxeCars for car rental inquiries."
+    />
+    <meta name="keywords" content="contact, customer service, phone, email" />
+    <title>Contact Us - LuxeCars</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="nav-container">
+        <div class="nav container">
+          <a href="index.html" class="logo">LuxeCars<span>.</span></a>
+          <div class="navbar">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="featured.html" class="nav-link">Featured</a>
+            <a href="rentals.html" class="nav-link">Rentals</a>
+            <a href="contact.html" class="nav-link active">Contact</a>
+            <a href="reviews.html" class="nav-link">Reviews</a>
+          </div>
+          <div class="nav-icons">
+            <a href="#" aria-label="Search" class="nav-icon"
+              ><i class="bx bx-search"></i
+            ></a>
+            <button
+              id="auth-btn"
+              class="nav-icon user-icon"
+              aria-label="User account"
+            >
+              <i class="bx bxs-user"></i>
+            </button>
+            <div id="user-menu" class="user-menu hidden">
+              <a href="#" id="user-profile-link" class="user-menu-item"
+                >Profile</a
+              >
+              <a href="#" id="logout-btn" class="user-menu-item">Logout</a>
+            </div>
+            <button
+              class="menu-toggle"
+              aria-label="Toggle menu"
+              aria-expanded="false"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="contact-hero">
+      <div class="container">
+        <h1>Get in Touch</h1>
+        <p>We're here to help! Contact us anytime</p>
+      </div>
+    </section>
+
+    <section class="contact container" id="contact">
+      <div class="section-header">
+        <h2>Contact Information</h2>
+        <p class="section-subtitle">
+          Reach out to us through any of these channels
+        </p>
+      </div>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="info-box">
+            <i class="bx bxs-phone"></i>
+            <h4>Phone</h4>
+            <p>+212 5XX XXX XXX</p>
+            <p class="info-subtext">Available 24/7</p>
+          </div>
+          <div class="info-box">
+            <i class="bx bxs-envelope"></i>
+            <h4>Email</h4>
+            <p>info@luxecars.com</p>
+            <p class="info-subtext">Response within 2 hours</p>
+          </div>
+          <div class="info-box">
+            <i class="bx bxs-map"></i>
+            <h4>Location</h4>
+            <p>Casablanca, Morocco</p>
+            <p class="info-subtext">Downtown Office</p>
+          </div>
+          <div class="info-box">
+            <i class="bx bxl-whatsapp"></i>
+            <h4>WhatsApp</h4>
+            <p>Chat with us instantly</p>
+            <p class="info-subtext">Use the chat widget →</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-form-section container">
+      <div class="section-header">
+        <h2>Send us a Message</h2>
+        <p class="section-subtitle">
+          Fill out the form below and we'll get back to you soon
+        </p>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="John Doe"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="john@example.com"
+              required
+            />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+212 6XX XXX XXX"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="How can we help?"
+              required
+            />
+          </div>
+        </div>
+        <div class="form-group full-width">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Tell us more about your inquiry..."
+            rows="5"
+            required
+          ></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </section>
+
+    <section class="faq-section container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-content">
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>What documents do I need to rent a car?</h3>
+            <i class="bx bx-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>
+              You'll need a valid driver's license, passport/ID, and a credit
+              card for the security deposit. International visitors may need an
+              IDP (International Driving Permit).
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>What is the minimum rental period?</h3>
+            <i class="bx bx-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>
+              The minimum rental period is 1 day. We offer flexible rental
+              options from hourly to monthly packages.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Can I cancel my booking?</h3>
+            <i class="bx bx-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Yes! You can cancel your booking free of charge up to 24 hours
+              before the rental date. Cancellations within 24 hours may incur a
+              fee.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Are your cars insured?</h3>
+            <i class="bx bx-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>
+              All our vehicles come with comprehensive insurance coverage.
+              Additional insurance options are available if you want extra
+              protection.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>What if the car breaks down?</h3>
+            <i class="bx bx-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>
+              We offer 24/7 roadside assistance. Simply call our emergency line
+              and we'll send help to you immediately. No extra charges for
+              mechanical issues.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Do you offer delivery service?</h3>
+            <i class="bx bx-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Yes! We offer vehicle delivery to your hotel or residence for
+              rentals over 3 days. Additional charges may apply.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content container">
+        <div class="footer-section">
+          <h3>LuxeCars</h3>
+          <p>Premium car rental service for your every journey.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="featured.html">Featured</a></li>
+            <li><a href="rentals.html">Rentals</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"
+              ><i class="bx bxl-facebook"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="bx bxl-instagram"></i
+            ></a>
+            <a href="#" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 LuxeCars. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- ============ AUTH MODAL ============ -->
+    <div id="auth-modal" class="modal hidden">
+      <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="auth-container">
+          <div id="login-form" class="auth-form active">
+            <h2>Login</h2>
+            <form id="login-input">
+              <input type="email" placeholder="Email" required />
+              <input type="password" placeholder="Password" required />
+              <button type="submit" class="auth-btn">Login</button>
+            </form>
+            <p>
+              Don't have an account? <a href="#" class="toggle-auth">Sign up</a>
+            </p>
+          </div>
+          <div id="signup-form" class="auth-form">
+            <h2>Create Account</h2>
+            <form id="signup-input">
+              <input type="text" placeholder="Full Name" required />
+              <input type="email" placeholder="Email" required />
+              <input type="password" placeholder="Password" required />
+              <input type="password" placeholder="Confirm Password" required />
+              <button type="submit" class="auth-btn">Sign Up</button>
+            </form>
+            <p>
+              Already have an account? <a href="#" class="toggle-auth">Login</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ WHATSAPP WIDGET ============ -->
+    <div class="whatsapp-widget">
+      <button
+        class="whatsapp-toggle"
+        id="whatsapp-toggle"
+        aria-label="Open WhatsApp chat"
+      >
+        <i class="bx bxl-whatsapp"></i>
+      </button>
+      <div id="whatsapp-chat" class="whatsapp-chat hidden">
+        <div class="whatsapp-header">
+          <h3>LuxeCars Support</h3>
+          <button class="whatsapp-close" id="whatsapp-close">&times;</button>
+        </div>
+        <div class="whatsapp-messages" id="whatsapp-messages">
+          <div class="message bot-message">
+            <p>Hello! 👋 How can we help you today?</p>
+          </div>
+        </div>
+        <form id="whatsapp-form" class="whatsapp-input-form">
+          <input
+            type="text"
+            id="whatsapp-input"
+            placeholder="Type your message..."
+            required
+          />
+          <button type="submit" aria-label="Send message">
+            <i class="bx bx-send"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="auth.js"></script>
+    <script src="whatsapp.js"></script>
+    <script src="contact.js"></script>
+  </body>
+</html>
